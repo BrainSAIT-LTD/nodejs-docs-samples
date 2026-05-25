@@ -16,7 +16,7 @@
   "dependencies": {
     "@google-cloud/compute": "^4.0.0",
     "@sendgrid/mail": "^8.0.0",
-    "nodemailer": "^6.0.0",
+    "nodemailer": "^8.0.8",
     "nodemailer-smtp-transport": "^2.7.4"
   },
   "devDependencies": {
@@ -25,6 +25,6 @@
     "chai": "^4.2.0",
     "mocha": "^10.0.0",
     "proxyquire": "^2.0.1",
-    "uuid": "^10.0.0"
+    "uuid": "^14.0.0"
   }
 }
